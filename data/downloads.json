@@ -3,7 +3,7 @@
   "repository": "wlei24/sparepage-releases",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-11-18T01:38:25.161Z",
-  "updated_at": "2026-12-22T21:02:59.289635Z",
+  "updated_at": "2026-12-23T20:54:11.433250Z",
   "snapshots": [
     {
       "at": "2026-11-18T01:38:25.161Z",
@@ -951,6 +951,34 @@
     {
       "at": "2026-12-22T21:02:59.289635Z",
       "date": "2026-12-23",
+      "total": 16,
+      "assets": [
+        {
+          "id": 758391587,
+          "version": "v0.2.4",
+          "name": "SparePage-0.2.4-macOS-arm64.dmg",
+          "downloads": 5,
+          "available": true
+        },
+        {
+          "id": 757702526,
+          "version": "v0.2.3",
+          "name": "SparePage-0.2.3-macOS-arm64.dmg",
+          "downloads": 3,
+          "available": true
+        },
+        {
+          "id": 775901613,
+          "version": "v0.2.5",
+          "name": "SparePage-0.2.5-macOS-arm64.dmg",
+          "downloads": 8,
+          "available": true
+        }
+      ]
+    },
+    {
+      "at": "2026-12-23T20:54:11.433250Z",
+      "date": "2026-12-24",
       "total": 16,
       "assets": [
         {
